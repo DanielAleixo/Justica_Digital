@@ -1,0 +1,111 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <ion-icon name="stats-chart" color="primary"></ion-icon>
+      Indicadores ODS 16
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="header-section">
+    <ion-icon name="analytics-outline" color="primary" class="header-icon"></ion-icon>
+    <h1>Dashboard de Indicadores</h1>
+    <p class="subtitle">Dados em tempo real das experiências reportadas</p>
+  </div>
+
+  <!-- Estatísticas Rápidas -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon primary">
+        <ion-icon name="document-text-outline"></ion-icon>
+      </div>
+      <div class="stat-info">
+        <div class="stat-number">+250</div>
+        <div class="stat-label">Relatos</div>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon success">
+        <ion-icon name="trending-up-outline"></ion-icon>
+      </div>
+      <div class="stat-info">
+        <div class="stat-number">87%</div>
+        <div class="stat-label">Anônimos</div>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon warning">
+        <ion-icon name="alert-circle-outline"></ion-icon>
+      </div>
+      <div class="stat-info">
+        <div class="stat-number">15</div>
+        <div class="stat-label">Cidades</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card Principal -->
+  <ion-card class="dashboard-card">
+    <ion-card-header>
+      <ion-card-title>📊 Visualização de Dados</ion-card-title>
+      <ion-card-subtitle>Relatórios processados em tempo real</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="dashboard-placeholder">
+        <ion-icon name="bar-chart-outline" color="medium"></ion-icon>
+        <p>Dashboard interativo carregando...</p>
+        <ion-button expand="block" color="primary" (click)="abrirDashboardCompleto()">
+          <ion-icon name="open-outline" slot="start"></ion-icon>
+          Abrir Dashboard Completo
+        </ion-button>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Metas Monitoradas -->
+  <ion-card class="info-card">
+    <ion-card-header>
+      <ion-card-title>🎯 Metas do ODS 16 Monitoradas</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <div class="meta-item">
+        <div class="meta-badge">16.1</div>
+        <div class="meta-content">
+          <strong>Reduzir violência digital</strong>
+          <p>Cyberbullying, discurso de ódio e assédio online</p>
+        </div>
+      </div>
+
+      <div class="meta-item">
+        <div class="meta-badge">16.3</div>
+        <div class="meta-content">
+          <strong>Promover acesso à justiça</strong>
+          <p>Orientação sobre direitos e canais de denúncia</p>
+        </div>
+      </div>
+
+      <div class="meta-item">
+        <div class="meta-badge">16.6</div>
+        <div class="meta-content">
+          <strong>Instituições transparentes</strong>
+          <p>Prestação de contas e eficácia institucional</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Call to Action -->
+  <div class="cta-section">
+    <p class="cta-text">Seu relato faz a diferença! Contribua com dados para políticas públicas mais eficazes.</p>
+    <ion-button expand="block" fill="outline" size="small" routerLink="/relatar">
+      <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+      Fazer um Relato
+    </ion-button>
+  </div>
+</ion-content>
+
+<app-nav></app-nav>

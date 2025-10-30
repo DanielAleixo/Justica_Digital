@@ -1,0 +1,7 @@
+{
+  "name": "JusticaDigitalDef",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

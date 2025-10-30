@@ -1,0 +1,109 @@
+.custom-nav {
+  ion-toolbar {
+    --background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    --border-color: #ffd54f;
+    --border-width: 2px 0 0 0;
+    --border-style: solid;
+    height: 70px;
+  }
+
+  .nav-buttons {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    padding: 0 8px;
+  }
+
+  .nav-button {
+    --padding-start: 8px;
+    --padding-end: 8px;
+    --color: rgba(255, 255, 255, 0.7);
+    --color-activated: #ffd54f;
+    --color-focused: #ffd54f;
+    margin: 0;
+    min-width: auto;
+    flex: 1;
+    max-width: 25%;
+
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+
+      ion-icon {
+        font-size: 20px;
+        transition: all 0.3s ease;
+      }
+
+      ion-label {
+        font-size: 10px;
+        font-weight: 600;
+        margin: 0;
+        transition: all 0.3s ease;
+      }
+    }
+
+    &.active {
+      --color: #ffd54f;
+
+      .nav-item {
+        ion-icon {
+          color: #ffd54f;
+          transform: scale(1.1);
+        }
+
+        ion-label {
+          color: #ffd54f;
+          font-weight: 700;
+        }
+      }
+    }
+
+    &:hover:not(.active) {
+      .nav-item {
+        ion-icon {
+          transform: scale(1.05);
+          color: rgba(255, 255, 255, 0.9);
+        }
+
+        ion-label {
+          color: rgba(255, 255, 255, 0.9);
+        }
+      }
+    }
+  }
+}
+
+/* Responsividade */
+@media (max-width: 360px) {
+  .custom-nav {
+    .nav-button {
+      .nav-item {
+        ion-icon {
+          font-size: 18px;
+        }
+
+        ion-label {
+          font-size: 9px;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .custom-nav {
+    .nav-button {
+      .nav-item {
+        ion-icon {
+          font-size: 22px;
+        }
+
+        ion-label {
+          font-size: 11px;
+        }
+      }
+    }
+  }
+}

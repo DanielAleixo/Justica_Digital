@@ -1,0 +1,101 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <ion-icon name="shield-checkmark" color="warning"></ion-icon>
+      Direitos Digitais
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="hero-section">
+    <ion-icon name="globe-outline" color="primary" class="hero-icon"></ion-icon>
+    <h1>Seus Direitos no Mundo Digital</h1>
+    <p class="subtitle">Proteção, privacidade e justiça no ciberespaço - ODS 16</p>
+  </div>
+
+  <!-- Card ODS 16 -->
+  <ion-card class="info-card">
+    <ion-card-header>
+      <ion-card-title>🎯 ODS 16: Paz, Justiça e Instituições Eficazes</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p>Seu projeto está alinhado com o ODS 16 da Agenda 2030, promovendo sociedades pacíficas, justas e inclusivas.</p>
+
+      <div class="metas">
+        <div class="meta-item">
+          <ion-icon name="checkmark-circle" color="success"></ion-icon>
+          <span><strong>Meta 16.1:</strong> Reduzir todas as formas de violência</span>
+        </div>
+        <div class="meta-item">
+          <ion-icon name="checkmark-circle" color="success"></ion-icon>
+          <span><strong>Meta 16.3:</strong> Promover o Estado de Direito</span>
+        </div>
+        <div class="meta-item">
+          <ion-icon name="checkmark-circle" color="success"></ion-icon>
+          <span><strong>Meta 16.10:</strong> Garantir acesso público à informação</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Card LGPD -->
+  <ion-card class="info-card">
+    <ion-card-header>
+      <ion-card-title>🔒 LGPD & Marco Civil da Internet</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p>Sua <strong>autodeterminação informativa</strong> é protegida por lei:</p>
+      <ul>
+        <li>Direito de saber quais dados são coletados</li>
+        <li>Controle sobre uso e armazenamento</li>
+        <li>Solicitar exclusão de dados pessoais</li>
+        <li>Privacidade e neutralidade da rede</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Card Violações -->
+  <ion-card class="info-card danger-card">
+    <ion-card-header>
+      <ion-card-title>⚠️ Tipos de Violação Digital</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <div class="violation-item">
+        <ion-icon name="warning" color="danger"></ion-icon>
+        <div>
+          <strong>Cyberbullying</strong>
+          <p>Assédio e violência sistemática online</p>
+        </div>
+      </div>
+
+      <div class="violation-item">
+        <ion-icon name="alert-circle" color="danger"></ion-icon>
+        <div>
+          <strong>Discurso de Ódio</strong>
+          <p>Incitação à discriminação e violência</p>
+        </div>
+      </div>
+
+      <div class="violation-item">
+        <ion-icon name="lock-closed" color="danger"></ion-icon>
+        <div>
+          <strong>Invasão de Privacidade</strong>
+          <p>Acesso não autorizado a dados pessoais</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Botão de Ação -->
+  <div class="action-section">
+    <ion-button expand="block" size="large" class="btn-report" (click)="irParaRelatar()">
+      <ion-icon name="warning" slot="start"></ion-icon>
+      RELATAR VIOLAÇÃO
+    </ion-button>
+
+    <p class="action-text">Ajude a construir estatísticas oficiais para políticas públicas mais eficazes</p>
+  </div>
+</ion-content>
+
+<app-nav></app-nav>

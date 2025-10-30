@@ -1,0 +1,53 @@
+<ion-footer class="custom-nav">
+  <ion-toolbar>
+    <ion-buttons class="nav-buttons">
+      <!-- Página Direitos -->
+      <ion-button
+        [class.active]="currentPage === 'direitos'"
+        (click)="navigateTo('direitos')"
+        class="nav-button"
+        fill="clear">
+        <div class="nav-item">
+          <ion-icon name="shield-checkmark-outline"></ion-icon>
+          <ion-label>Direitos</ion-label>
+        </div>
+      </ion-button>
+
+      <!-- Página Relatar -->
+      <ion-button
+        [class.active]="currentPage === 'relatar'"
+        (click)="navigateTo('relatar')"
+        class="nav-button"
+        fill="clear">
+        <div class="nav-item">
+          <ion-icon name="document-text-outline"></ion-icon>
+          <ion-label>Relatar</ion-label>
+        </div>
+      </ion-button>
+
+      <!-- Página Indicadores -->
+      <ion-button
+        [class.active]="currentPage === 'indicadores'"
+        (click)="navigateTo('indicadores')"
+        class="nav-button"
+        fill="clear">
+        <div class="nav-item">
+          <ion-icon name="stats-chart-outline"></ion-icon>
+          <ion-label>Indicadores</ion-label>
+        </div>
+      </ion-button>
+
+      <!-- Página Guia -->
+      <ion-button
+        [class.active]="currentPage === 'guia'"
+        (click)="navigateTo('guia')"
+        class="nav-button"
+        fill="clear">
+        <div class="nav-item">
+          <ion-icon name="book-outline"></ion-icon>
+          <ion-label>Guia</ion-label>
+        </div>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,96 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <ion-icon name="document-text" color="primary"></ion-icon>
+      Relatar Experiência
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="header-section">
+    <ion-icon name="shield-checkmark-outline" color="success" class="header-icon"></ion-icon>
+    <h1>Relato Anônimo</h1>
+    <p class="subtitle">Suas respostas são confidenciais e contribuem para indicadores do ODS 16</p>
+  </div>
+
+  <ion-card class="feature-card">
+    <ion-card-content>
+      <div class="feature-grid">
+        <div class="feature">
+          <ion-icon name="eye-off-outline" color="medium"></ion-icon>
+          <span>100% Anônimo</span>
+        </div>
+        <div class="feature">
+          <ion-icon name="lock-closed-outline" color="medium"></ion-icon>
+          <span>Dados Protegidos</span>
+        </div>
+        <div class="feature">
+          <ion-icon name="trending-up-outline" color="medium"></ion-icon>
+          <span>Indicadores Públicos</span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card class="info-card">
+    <ion-card-header>
+      <ion-card-title>📋 Como Funciona?</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <strong>Clique no botão abaixo</strong>
+          <p>Você será redirecionado para nosso formulário seguro</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <strong>Preencha o questionário</strong>
+          <p>Responda as perguntas sobre sua experiência</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <strong>Contribua com dados</strong>
+          <p>Seu relato vira indicador para políticas públicas</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Botão Principal -->
+  <div class="action-section">
+    <ion-button expand="block" size="large" class="btn-form" (click)="abrirFormulario()">
+      <ion-icon name="create-outline" slot="start"></ion-icon>
+      ABRIR FORMULÁRIO
+    </ion-button>
+
+    <p class="note">
+      <ion-icon name="open-outline" color="medium"></ion-icon>
+      O formulário abre em seu navegador
+    </p>
+  </div>
+
+  <!-- Informações Adicionais -->
+  <ion-card class="info-card secondary">
+    <ion-card-header>
+      <ion-card-title>ℹ️ Importante Saber</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>Não coletamos dados pessoais identificáveis</li>
+        <li>As informações são usadas apenas para pesquisa</li>
+        <li>Você pode fechar o formulário a qualquer momento</li>
+        <li>Seus dados são protegidos pela LGPD</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
+
+<app-nav></app-nav>

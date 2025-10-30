@@ -1,0 +1,149 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      <ion-icon name="book" color="primary"></ion-icon>
+      Guia Digital
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="header-section">
+    <ion-icon name="library-outline" color="primary" class="header-icon"></ion-icon>
+    <h1>Guia de Sobrevivência Digital</h1>
+    <p class="subtitle">Proteja-se e conheça seus direitos no ciberespaço</p>
+  </div>
+
+  <!-- E-book Principal -->
+  <ion-card class="ebook-card">
+    <ion-card-header>
+      <ion-card-title>📚 E-book: Justiça no Ciberespaço</ion-card-title>
+      <ion-card-subtitle>Seu guia prático de direitos e sobrevivência digital</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="ebook-content">
+        <div class="ebook-cover">
+          <ion-icon name="document-text-outline" color="primary"></ion-icon>
+        </div>
+
+        <div class="ebook-info">
+          <p>Este guia complementa a página de Direitos com um protocolo passo a passo para proteger-se e reagir à violência digital.</p>
+
+          <div class="features-list">
+            <div class="feature">
+              <ion-icon name="checkmark-circle" color="success"></ion-icon>
+              <span>Protocolo de Coleta de Provas Válidas</span>
+            </div>
+            <div class="feature">
+              <ion-icon name="checkmark-circle" color="success"></ion-icon>
+              <span>Canais Oficiais de Denúncia</span>
+            </div>
+            <div class="feature">
+              <ion-icon name="checkmark-circle" color="success"></ion-icon>
+              <span>Dicas de Cidadania Digital</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ion-button expand="block" color="primary" (click)="abrirEbook()" class="btn-download">
+        <ion-icon name="download-outline" slot="start"></ion-icon>
+        Baixar E-book Gratuito
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Dicas Rápidas -->
+  <ion-card class="tips-card">
+    <ion-card-header>
+      <ion-card-title>💡 Dicas Rápidas</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="tip-item">
+        <div class="tip-icon">
+          <ion-icon name="shield-checkmark-outline" color="primary"></ion-icon>
+        </div>
+        <div class="tip-content">
+          <strong>Proteja suas senhas</strong>
+          <p>Use senhas fortes e diferentes para cada serviço</p>
+        </div>
+      </div>
+
+      <div class="tip-item">
+        <div class="tip-icon">
+          <ion-icon name="eye-off-outline" color="primary"></ion-icon>
+        </div>
+        <div class="tip-content">
+          <strong>Controle sua privacidade</strong>
+          <p>Revise as configurações de privacidade regularmente</p>
+        </div>
+      </div>
+
+      <div class="tip-item">
+        <div class="tip-icon">
+          <ion-icon name="alert-circle-outline" color="primary"></ion-icon>
+        </div>
+        <div class="tip-content">
+          <strong>Cuidado com links</strong>
+          <p>Não clique em links suspeitos ou de remetentes desconhecidos</p>
+        </div>
+      </div>
+
+      <div class="tip-item">
+        <div class="tip-icon">
+          <ion-icon name="document-text-outline" color="primary"></ion-icon>
+        </div>
+        <div class="tip-content">
+          <strong>Salve as evidências</strong>
+          <p>Print screens e logs podem ser importantes provas</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Canais de Ajuda -->
+  <ion-card class="help-card">
+    <ion-card-header>
+      <ion-card-title>🆘 Canais de Ajuda</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <div class="help-item">
+        <ion-icon name="call-outline" color="danger"></ion-icon>
+        <div class="help-content">
+          <strong>Disque 100</strong>
+          <p>Direitos Humanos - Violações de direitos</p>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <ion-icon name="globe-outline" color="primary"></ion-icon>
+        <div class="help-content">
+          <strong>SaferNet</strong>
+          <p>www.safernet.org.br - Crimes na internet</p>
+        </div>
+      </div>
+
+      <div class="help-item">
+        <ion-icon name="business-outline" color="success"></ion-icon>
+        <div class="help-content">
+          <strong>Ministério Público</strong>
+          <p>Denúncias de crimes digitais</p>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Call to Action -->
+  <div class="action-section">
+    <p class="action-text">Precisa de ajuda imediata ou quer relatar uma violação?</p>
+    <ion-button expand="block" fill="outline" size="small" routerLink="/relatar">
+      <ion-icon name="warning-outline" slot="start"></ion-icon>
+      Relatar Agora
+    </ion-button>
+  </div>
+</ion-content>
+
+<app-nav></app-nav>
